@@ -56,6 +56,12 @@ nav .wrap{display:flex;align-items:center;gap:28px;height:56px}
   font-size:clamp(52px,10vw,104px);line-height:1.08;margin:22px 0 20px;
   text-shadow:0 6px 34px rgba(0,0,0,.35)}
 .hero p{color:rgba(255,255,255,.88);font-size:clamp(15px,2.4vw,19px);margin:0;line-height:1.7}
+.index{margin:42px auto 0;max-width:760px;border-top:1px solid rgba(255,255,255,.35);
+  display:flex;flex-wrap:wrap;justify-content:center}
+.index a{color:#fff;text-decoration:none;padding:16px 20px 4px;font-weight:700;font-size:16px}
+.index a small{display:block;color:rgba(255,255,255,.72);font-weight:400;font-size:13px;margin-top:4px}
+.index a:hover{text-decoration:underline;text-underline-offset:5px}
+@media(max-width:560px){.index a{padding:14px 12px 2px}}
 .scrollcue{position:absolute;bottom:34px;left:50%;transform:translateX(-50%);
   color:#46605a;font-size:13px;display:flex;align-items:center;gap:8px;padding:10px 14px}
 .scrollcue i{font-style:normal;animation:bob 2.2s ease-in-out infinite;display:inline-block}
@@ -169,6 +175,11 @@ footer{padding:44px 0 64px}
   <div class="eyebrow">ANDROID · LSPOSED · SWIFTUI</div>
   <h1>lengroo 的主页</h1>
   <p>Android 开发者，主攻 LSPosed 模块。<br>做能用的东西，修真实的 bug。</p>
+  <div class="index">
+    <a href="https://github.com/lengroo/pdd-LiquidGlass">PddLG<small>拼多多液态玻璃底栏 · v1.0.24</small></a>
+    <a href="https://github.com/lengroo/oolong-ios">Oolong iOS<small>贴吧客户端移植 · v1.0.5</small></a>
+    <a href="https://github.com/lengroo/AlbumQrLogin">AlbumQrLogin<small>相册扫码直通 · v1.1.0</small></a>
+  </div>
   <a class="scrollcue" href="#intro">向下进入主页 <i>↓</i></a>
 </header>
 
