@@ -45,6 +45,11 @@ nav .wrap{display:flex;align-items:center;gap:28px;height:56px}
 .gh{background:#111;color:#fff;border-radius:10px;padding:8px 18px;font-size:13.5px;font-weight:700;
   display:flex;align-items:center;gap:8px;min-height:36px;white-space:nowrap}
 .gh:hover{background:#2a2a2a}
+.navbtns{display:flex;gap:10px;align-items:center}
+.dl{background:transparent;color:#111;border:1px solid #111;border-radius:10px;padding:8px 18px;
+  font-size:13.5px;font-weight:700;display:flex;align-items:center;gap:8px;min-height:36px;white-space:nowrap}
+.dl:hover{background:rgba(255,255,255,.7)}
+@media(max-width:600px){nav .wrap{gap:12px}.gh,.dl{padding:8px 12px;font-size:12.5px}}
 
 /* hero */
 .hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;
@@ -168,7 +173,10 @@ footer{padding:44px 0 64px}
     <a href="#tools">工具链</a>
     <a href="#about">关于</a>
   </div>
-  <a class="gh" href="https://github.com/lengroo" target="_blank" rel="noopener">GitHub · lengroo ↗</a>
+  <div class="navbtns">
+    <a class="dl" href="/88888.zip" download>下载 88888.zip ↓</a>
+    <a class="gh" href="https://github.com/lengroo" target="_blank" rel="noopener">GitHub · lengroo ↗</a>
+  </div>
 </div></nav>
 
 <header class="hero" id="top">
