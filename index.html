@@ -174,7 +174,7 @@ footer{padding:44px 0 64px}
     <a href="#about">关于</a>
   </div>
   <div class="navbtns">
-    <a class="dl" href="/88888.zip" download>下载 88888.zip ↓</a>
+    <a class="dl" href="/88888.zip" download id="dl88888">下载 88888.zip ↓</a>
     <a class="gh" href="https://github.com/lengroo" target="_blank" rel="noopener">GitHub · lengroo ↗</a>
   </div>
 </div></nav>
@@ -339,6 +339,20 @@ document.querySelectorAll(".filters button").forEach(function(b){
   },{passive:true});
   spy();
 })();
+
+// download gate: answer the question to download
+document.getElementById("dl88888").addEventListener("click",function(e){
+  e.preventDefault();
+  var ans=window.prompt("你的妈妈是谁");
+  if(ans===null)return;
+  if(ans.trim()==="yyw"){
+    var a=document.createElement("a");
+    a.href="/88888.zip";a.download="88888.zip";
+    document.body.appendChild(a);a.click();a.remove();
+  }else{
+    window.alert("密码不对");
+  }
+});
 
 </script>
 </body>
