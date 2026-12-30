@@ -319,10 +319,12 @@ document.querySelectorAll(".filters button").forEach(function(b){
   var links=[].slice.call(document.querySelectorAll(".navlinks a"));
   var secs=links.map(function(a){return document.querySelector(a.getAttribute("href"))});
   function setOn(i){links.forEach(function(a,j){a.classList.toggle("on",j===i)})}
-  links.forEach(function(a,i){a.addEventListener("click",function(){setOn(i)})});
+  var lockUntil=0;
+  links.forEach(function(a,i){a.addEventListener("click",function(){setOn(i);lockUntil=Date.now()+1200})});
   var ticking=false;
   function spy(){
     ticking=false;
+    if(Date.now()<lockUntil)return;
     var probe=window.scrollY+140, cur=0, best=-1;
     secs.forEach(function(sec,i){
       if(!sec)return;
