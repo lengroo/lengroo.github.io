@@ -269,9 +269,15 @@ var projects=[
   excerpt:"水泥封心文案 App，Java 写的公开项目。2026 年 12 月换了新签名，装新版前需先卸载旧版。",
   tags:["Java","Android"],cover:"c-gray",big:"snfx",
   url:"https://github.com/lengroo/snfx"},
- {name:"PgAdBlock",cat:"lsposed",cover:"c-plum",big:"PgAdBlock",priv:true},
- {name:"HiPro",cat:"lsposed",cover:"c-blue",big:"HiPro",priv:true},
- {name:"AfuseKtProUnlock",cat:"lsposed",cover:"c-amber",big:"AfuseKt",priv:true}
+ {name:"PgAdBlock · 胖乖生活去广告",cat:"lsposed",catLabel:"LSPosed",date:"v1.1",
+  excerpt:"胖乖生活去广告 + 启动加速的 LSPosed 模块。私密仓库，不公开源码。",
+  tags:["Kotlin","去广告"],cover:"c-plum",big:"PgAdBlock",priv:true},
+ {name:"HiPro · Hills 解锁",cat:"lsposed",catLabel:"LSPosed",date:"v1.0",
+  excerpt:"Hills 解锁模块，带 native 库。私密仓库，不公开源码。",
+  tags:["Kotlin","Native"],cover:"c-blue",big:"HiPro",priv:true},
+ {name:"AfuseKtProUnlock · AfuseKt Pro 解锁",cat:"lsposed",catLabel:"LSPosed",date:"v1.1",
+  excerpt:"AfuseKt Pro 本地解锁模块，适配 3.4.6.1，会员状态显示为永久会员。私密仓库，不公开源码。",
+  tags:["Kotlin","解锁"],cover:"c-amber",big:"AfuseKt",priv:true}
 ];
 
 var grid=document.getElementById("grid"), empty=document.getElementById("empty");
@@ -281,7 +287,12 @@ function render(f){
     if(p.priv){
       return '<article class="card"><div class="cover '+p.cover+'">'+
         '<span class="big">'+p.big+'</span></div>'+
-        '<div class="body"><h3>'+p.name+'</h3></div></article>';
+        '<div class="body">'+
+        '<div class="meta"><span class="cat">'+p.catLabel+'</span><span>'+p.date+'</span></div>'+
+        '<div class="author">作者：lengroo</div>'+
+        '<h3>'+p.name+'</h3><p>'+p.excerpt+'</p>'+
+        '<div class="tags">'+p.tags.map(function(t){return '<span>#'+t+'</span>'}).join("")+'</div>'+
+        '</div></article>';
     }
     var inner=
       '<div class="cover '+p.cover+'">'+(p.pin?'<span class="pin">置顶</span>':'')+
